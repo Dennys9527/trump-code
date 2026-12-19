@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-18T18:34:59Z",
-    "evolved_rules_added": 48
+    "last_evolution": "2026-12-19T18:01:56Z",
+    "evolved_rules_added": 43
   },
   "rules": [
     {
@@ -14364,6 +14364,31 @@
     },
     {
       "features": [
+        "questions_yes",
+        "kw_dow_2plus",
+        "kw_president_of_the_united_states"
+      ],
+      "direction": "LONG",
+      "hold": 2,
+      "id": "c1f4f5e99c2d",
+      "n_cond": 3,
+      "train_trades": 7,
+      "train_win_rate": 85.7,
+      "train_avg": 1.026,
+      "test_trades": 6,
+      "test_win_rate": 100.0,
+      "test_avg": 0.665,
+      "combined_score": 92.9,
+      "origin": "crossover",
+      "born_date": "2026-12-19",
+      "weight": 1.0,
+      "parents": [
+        "kw_dow_2plus+kw_interest_rate",
+        "kw_biden+kw_president_of_the_united_states"
+      ]
+    },
+    {
+      "features": [
         "kw_signed",
         "kw_tariffs"
       ],
@@ -14857,36 +14882,6 @@
       "parents": [
         "kw_dow_2plus+kw_thank_you_for_your_attention",
         "is_friday+kw_signed"
-      ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "open_thank_you_for_your_attention",
-        "kw_energy",
-        "open_jobs"
-      ],
-      "direction": "LONG",
-      "hold": 1,
-      "id": "68e54610555b",
-      "n_cond": 3,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 0.873,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.885,
-      "combined_score": 91.7,
-      "origin": "crossover",
-      "born_date": "2026-06-06",
-      "weight": 1.0,
-      "parents": [
-        "kw_economy+kw_energy",
-        "open_energy+open_jobs"
       ],
       "learn_stats": {
         "correct": 0,
